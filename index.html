@@ -38,7 +38,7 @@
     :root { --rojo:#E3001B; --negro:#000; --blanco:#fff; }
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; }
-    body { font-family:"Frank Ruhl Libre",Georgia,serif; background:var(--negro); color:var(--blanco); overflow-x:hidden; }
+    body { font-family:"Frank Ruhl Libre",Georgia,serif; background:var(--negro); color:var(--blanco); overflow-x:hidden; width:100%; max-width:100vw; }
 
     nav { position:fixed; top:0; left:0; right:0; z-index:999; padding:14px 60px; display:flex; align-items:center; justify-content:space-between; background:rgba(0,0,0,0.92); backdrop-filter:blur(14px); border-bottom:1px solid rgba(255,255,255,0.07); }
     .nav-logo { height:30px; width:auto; display:block; }
@@ -144,26 +144,34 @@
     .footer-legal-sep { font-size:11px; color:rgba(255,255,255,.15); }
 
     @media (max-width:900px) {
-      nav { padding:10px 20px; }
+      nav { padding:10px 16px; }
       .nav-ig { display:none; }
-      .nav-cta { font-size:11px; padding:7px 14px; }
-      .hero { grid-template-columns:1fr; min-height:auto; }
-      .hero-left { padding:50px 24px; }
-      .hero-right { min-height:55vw; }
-      .manifiesto,.criterios,.categorias,.comite,.cta { padding:60px 24px; }
+      .nav-cta { font-size:11px; padding:7px 12px; letter-spacing:.08em; }
+      .hero { grid-template-columns:1fr; height:auto; min-height:auto; overflow:hidden; }
+      .hero-left { padding:40px 20px 28px 20px; overflow:hidden; }
+      .hero-title { font-size:clamp(60px,16vw,90px); }
+      .hero-sub { font-size:clamp(28px,8vw,40px); margin-bottom:20px; }
+      .hero-pill { white-space:normal; font-size:12px; padding:8px 16px; display:block; width:100%; box-sizing:border-box; text-align:center; }
+      .hero-right { min-height:60vw; overflow:hidden; }
+      .sello-hero { width:90%; max-width:320px; }
+      .manifiesto,.criterios,.categorias,.comite,.cta { padding:56px 20px; }
       .manifiesto-body { grid-template-columns:1fr; gap:32px; }
       .criterio { grid-template-columns:1fr; gap:12px; }
       .criterio-r { padding-left:0; border-left:none; border-top:3px solid var(--rojo); padding-top:12px; }
-      .comite-grid { grid-template-columns:repeat(3,1fr); gap:16px 12px; }
-      .avatar-img { width:120px; height:120px; }
-      .cta::before { font-size:36px; }
-      footer { padding:24px; flex-direction:column; gap:14px; text-align:center; }
+      .comite-grid { grid-template-columns:repeat(3,1fr); gap:16px 10px; }
+      .avatar-img { width:110px; height:110px; }
+      .cta::before { font-size:32px; }
+      .footer-top { padding:20px; flex-direction:column; align-items:center; text-align:center; }
       .footer-center { flex-direction:column; gap:10px; }
+      .footer-legal { padding:12px 20px; }
+      .cat-tab { font-size:11px; padding:7px 10px; }
     }
     @media (max-width:500px) {
-      .comite-grid { grid-template-columns:repeat(2,1fr); gap:14px 10px; }
+      .comite-grid { grid-template-columns:repeat(2,1fr); gap:12px 8px; }
       .avatar-img { width:130px; height:130px; }
       .nav-logo { height:22px; }
+      .hero-pill { font-size:11px; }
+      .cat-tabs { gap:6px; }
     }
   </style>
 </head>
@@ -304,11 +312,9 @@
     <span class="footer-copy">© 2026 MUY SIBARITA · sellomuysibarita.com</span>
   </div>
   <div class="footer-legal">
-    <a href="/aviso-legal" class="footer-legal-link">Aviso Legal</a>
+    <a href="https://muysibarita.com/politica-de-privacidad/" target="_blank" class="footer-legal-link">Política de Privacidad</a>
     <span class="footer-legal-sep">·</span>
-    <a href="/politica-privacidad" class="footer-legal-link">Política de Privacidad</a>
-    <span class="footer-legal-sep">·</span>
-    <a href="/politica-cookies" class="footer-legal-link">Política de Cookies</a>
+    <a href="https://muysibarita.com/politica-de-cookies/" target="_blank" class="footer-legal-link">Política de Cookies</a>
     <span class="footer-legal-sep">·</span>
     <a href="mailto:info@muysibarita.com" class="footer-legal-link">Contacto</a>
   </div>
