@@ -20,7 +20,7 @@
   .hero { position:relative; padding-top:56px; }
   .std { letter-spacing:.5em; font-weight:900; font-size:13px; text-transform:uppercase; }
   .barra { position:absolute; top:0; right:12%; width:24%; height:330px; background:var(--rojo); z-index:0; }
-  .sello { position:absolute; top:46px; right:calc(12% - 22%); width:min(46vw, 270px); z-index:1; filter:drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
+  .sello { position:absolute; top:50px; left:76%; transform:translateX(-50%); width:min(42vw, 270px); height:auto; z-index:1; filter:drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
   .titulo { position:relative; z-index:2; margin:330px 0 0; font-weight:900; font-size:clamp(40px, 11vw, 64px); line-height:1.02; }
   .titulo .r { color:var(--rojo); display:block; }
   .fecha { margin:36px 0 0; font-weight:900; font-size:clamp(54px, 17vw, 96px); line-height:1; letter-spacing:-.01em; }
@@ -67,9 +67,9 @@
   .pie { text-align:center; color:var(--gris); font-size:14px; padding:0 28px 48px; }
 
   @media (max-width: 520px) {
-    .barra { height:270px; right:8%; width:26%; }
-    .sello { right:-4%; top:44px; width:40vw; }
-    .titulo { margin-top:290px; }
+    .barra { height:250px; right:12%; width:26%; }
+    .sello { left:75%; top:48px; width:44vw; }
+    .titulo { margin-top:240px; }
     .etq { flex-basis:72px; }
     .val { font-size:20px; }
   }
