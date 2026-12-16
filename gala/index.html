@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gala Sello Muy Sibarita · 8 de febrero de 2027</title>
+<meta name="description" content="Confirma tu asistencia a la Gala del Sello Muy Sibarita, el lunes 8 de febrero de 2027 en el Teatro La Latina, Madrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --rojo:#E3001B; --negro:#000; --blanco:#fff; --gris:#9a9a9a; --linea:#2a2a2a; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--negro); color:var(--blanco); font-family:'Frank Ruhl Libre', Georgia, serif; font-weight:300; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 28px; }
+
+  /* Cabecera con sello */
+  .hero { position:relative; padding-top:56px; }
+  .std { letter-spacing:.5em; font-weight:900; font-size:13px; text-transform:uppercase; }
+  .barra { position:absolute; top:0; right:12%; width:24%; height:330px; background:var(--rojo); z-index:0; }
+  .sello { position:absolute; top:46px; right:calc(12% - 22%); width:min(46vw, 270px); z-index:1; filter:drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
+  .titulo { position:relative; z-index:2; margin:330px 0 0; font-weight:900; font-size:clamp(40px, 11vw, 64px); line-height:1.02; }
+  .titulo .r { color:var(--rojo); display:block; }
+  .fecha { margin:36px 0 0; font-weight:900; font-size:clamp(54px, 17vw, 96px); line-height:1; letter-spacing:-.01em; }
+  .fecha .r { color:var(--rojo); }
+
+  .texto { margin-top:56px; font-size:19px; }
+  .texto p { margin:0 0 20px; }
+  .texto b { font-weight:700; }
+
+  .datos { margin-top:40px; border-top:1px solid var(--rojo); }
+  .fila { display:flex; gap:24px; align-items:baseline; padding:18px 0; border-bottom:1px solid var(--linea); }
+  .fila:last-child { border-bottom:1px solid var(--rojo); }
+  .etq { flex:0 0 84px; font-weight:900; font-size:12px; letter-spacing:.35em; text-transform:uppercase; }
+  .val { font-weight:700; font-size:22px; }
+
+  /* Formulario */
+  #confirmar { margin-top:72px; padding-bottom:80px; }
+  h2 { font-weight:900; font-size:34px; line-height:1.1; margin:0 0 8px; }
+  h2 .r { color:var(--rojo); }
+  .sub { color:#cfcfcf; margin:0 0 28px; font-size:18px; }
+  h2 + form { margin-top:28px; }
+  label { display:block; font-weight:700; font-size:12px; letter-spacing:.3em; text-transform:uppercase; margin:22px 0 8px; }
+  label .op { color:var(--gris); font-weight:400; letter-spacing:.1em; text-transform:none; font-size:14px; }
+  input[type=text], input[type=email], textarea {
+    width:100%; background:#0c0c0c; color:var(--blanco); border:1px solid #3a3a3a; border-radius:0;
+    padding:14px 14px; font:inherit; font-weight:400; font-size:18px; outline:none;
+  }
+  input:focus, textarea:focus { border-color:var(--rojo); }
+  textarea { min-height:84px; resize:vertical; }
+  .check { display:flex; gap:12px; align-items:flex-start; margin-top:22px; font-size:15px; color:#cfcfcf; text-transform:none; letter-spacing:0; font-weight:300; }
+  .check input { margin-top:5px; accent-color:var(--rojo); width:18px; height:18px; flex:0 0 auto; }
+  .check a { color:var(--blanco); }
+  .oculto { position:absolute; left:-9999px; height:0; overflow:hidden; }
+  button.cta { margin-top:32px; width:100%; background:var(--rojo); color:var(--blanco); border:0; padding:18px 20px; font:inherit; font-weight:900; font-size:18px; letter-spacing:.2em; text-transform:uppercase; cursor:pointer; }
+  button.cta:hover { background:#c20017; }
+  button.cta:disabled { opacity:.6; cursor:wait; }
+  .error { color:#ff6b78; margin-top:14px; font-size:16px; min-height:1.2em; }
+
+  /* Confirmado */
+  #gracias { display:none; margin-top:72px; padding-bottom:80px; }
+  .botones { display:grid; gap:12px; margin-top:28px; }
+  .btn { display:block; text-align:center; text-decoration:none; padding:16px 18px; border:1px solid var(--blanco); color:var(--blanco); font-weight:700; font-size:16px; letter-spacing:.12em; text-transform:uppercase; }
+  .btn.primario { background:var(--rojo); border-color:var(--rojo); }
+  .pie { text-align:center; color:var(--gris); font-size:14px; padding:0 28px 48px; }
+
+  @media (max-width: 520px) {
+    .barra { height:270px; right:8%; width:26%; }
+    .sello { right:-4%; top:44px; width:40vw; }
+    .titulo { margin-top:290px; }
+    .etq { flex-basis:72px; }
+    .val { font-size:20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="barra" aria-hidden="true"></div>
+  <img class="sello" src="assets/sello.png" alt="Sello Muy Sibarita" width="270" height="270">
+  <div class="std">Save the date</div>
+  <h1 class="titulo"><span class="r">GALA SELLO</span>MUY SIBARITA</h1>
+  <p class="fecha">8 FEB <span class="r">2027</span></p>
+</header>
+
+<main class="wrap">
+  <section class="texto">
+    <p>Una noche para celebrar el buen gusto, reunir a productores, marcas y Sibaritas en torno a los productos distinguidos con nuestro <b>Sello Muy Sibarita</b>.</p>
+    <p>Productos que destacan por su calidad, su autenticidad y por estar <b>bien hechos</b>. Productos que recomendamos con criterio, que merecen ser descubiertos y, sobre todo, ser disfrutados una y otra vez.</p>
+    <p>Queremos celebrar con quienes, como tú, saben apreciar lo extraordinario.</p>
+    <p><b>Nos encantará contar contigo en esta noche tan especial.</b></p>
+  </section>
+
+  <section class="datos" aria-label="Datos del evento">
+    <div class="fila"><span class="etq">Fecha</span><span class="val">Lunes 8 de febrero de 2027</span></div>
+    <div class="fila"><span class="etq">Hora</span><span class="val">20:00 h</span></div>
+    <div class="fila"><span class="etq">Lugar</span><span class="val">Teatro La Latina, Madrid</span></div>
+  </section>
+
+  <section id="confirmar">
+    <h2>Confirma tu <span class="r">asistencia</span></h2>
+
+    <form id="form" novalidate>
+      <label for="nombre">Nombre y apellidos</label>
+      <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+
+      <label for="email">Correo electrónico</label>
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+
+      <label for="empresa">Empresa o marca <span class="op">(opcional)</span></label>
+      <input id="empresa" name="empresa" type="text" autocomplete="organization">
+
+
+
+      <div class="oculto" aria-hidden="true">
+        <label for="web">No rellenar</label>
+        <input id="web" name="web" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <label class="check" for="consentimiento">
+        <input id="consentimiento" name="consentimiento" type="checkbox">
+        <span>Acepto que Muy Sibarita guarde mis datos para gestionar mi asistencia a la gala. Puedes consultar la <a href="/privacidad" target="_blank" rel="noopener">política de privacidad</a>.</span>
+      </label>
+
+      <button class="cta" type="submit" id="enviar">Confirmar asistencia</button>
+      <div class="error" id="error" role="alert"></div>
+    </form>
+  </section>
+
+  <section id="gracias" aria-live="polite">
+    <h2><span class="r">¡Confirmado!</span></h2>
+    <p class="sub" id="gracias-texto">Nos vemos el lunes 8 de febrero a las 20:00 h en el Teatro La Latina. Te hemos enviado un correo con la confirmación.</p>
+    <div class="botones">
+      <a class="btn primario" href="/api/ics">Añadir a mi calendario (iPhone, Android, Outlook)</a>
+      <a class="btn" id="gcal" href="#" target="_blank" rel="noopener">Añadir a Google Calendar</a>
+    </div>
+  </section>
+</main>
+
+<p class="pie">Muy Sibarita · Sello Muy Sibarita</p>
+
+<script>
+(function () {
+  var form = document.getElementById('form');
+  var btn = document.getElementById('enviar');
+  var err = document.getElementById('error');
+
+  var gcal = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: 'Gala Sello Muy Sibarita',
+    dates: '20270208T190000Z/20270208T233000Z',
+    location: 'Teatro La Latina, Plaza de la Cebada, 2, 28005 Madrid',
+    details: 'Una noche para celebrar el buen gusto con productores, marcas y Sibaritas. Llegada y cóctel de bienvenida a las 20:00 h.'
+  });
+  document.getElementById('gcal').href = 'https://calendar.google.com/calendar/render?' + gcal.toString();
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    var d = {
+      nombre: form.nombre.value.trim(),
+      email: form.email.value.trim(),
+      empresa: form.empresa.value.trim(),
+      web: form.web.value,
+      consentimiento: form.consentimiento.checked
+    };
+    if (d.nombre.length < 2) { err.textContent = 'Escribe tu nombre.'; form.nombre.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) { err.textContent = 'Revisa tu correo electrónico.'; form.email.focus(); return; }
+    if (!d.consentimiento) { err.textContent = 'Necesitamos tu consentimiento para guardar tus datos.'; return; }
+
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    fetch('/api/rsvp', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+      .then(function (j) {
+        if (!j.ok) throw new Error(j.error || 'No hemos podido enviar la confirmación. Inténtalo de nuevo.');
+        form.parentElement.style.display = 'none';
+        var g = document.getElementById('gracias');
+        g.style.display = 'block';
+        g.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+      .catch(function (ex) {
+        err.textContent = ex.message;
+        btn.disabled = false; btn.textContent = 'Confirmar asistencia';
+      });
+  });
+})();
+</script>
+</body>
+</html>
