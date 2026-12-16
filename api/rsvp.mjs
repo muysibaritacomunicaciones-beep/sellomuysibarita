@@ -2,6 +2,7 @@
 //   1) aviso a Isa con los datos de quien confirma
 //   2) confirmación al invitado con el evento (.ics) adjunto
 // Variables de entorno (Vercel): RESEND_API_KEY, RSVP_TO, RSVP_FROM
+// Opcional: RSVP_REPLY_TO (a dónde van las respuestas del invitado; por defecto, RSVP_TO)
 import { crearICS, enlaceGoogleCalendar, EVENTO } from "./_ics.mjs";
 
 const html = (s) =>
@@ -68,6 +69,7 @@ export default async function handler(req, res) {
     await enviar(apiKey, {
       from: de,
       to: [email],
+      reply_to: process.env.RSVP_REPLY_TO || para,
       subject: "Confirmado: Gala Sello Muy Sibarita, 8 de febrero",
       html: `<div style="background:#000;padding:32px 20px;font-family:Georgia,serif;color:#fff">
         <div style="max-width:520px;margin:0 auto">
